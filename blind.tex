@@ -1,0 +1,85 @@
+﻿%!TEX encoding = UTF-8 Unicode
+%!TEX program = xelatex
+
+\documentclass[master,numbers]{hnuthesis}
+\usepackage{bm}
+\usepackage{algorithmicx,algpseudocode}
+\usepackage{float}
+\usepackage{array}
+\usepackage[export]{adjustbox}
+\usepackage{amsmath}
+
+\hnublindtrue
+
+\graphicspath{{figures/}}
+\hypersetup{
+  pdfsubject={Blind-review version of the thesis},
+  pdfauthor={},
+  pdfkeywords={HNU, thesis, LaTeX, template}
+}
+
+% 学校代码
+\hnucode{}
+% 学校名称
+\hnuname{}
+\enhnuname{}
+% 中图分类号
+\clc{}
+% 密级
+\secrettext{}
+
+% 标题
+\title{论文中文题目}
+\entitle{English Title of the Thesis}
+% 作者
+\author{}
+\enauthor{}
+% 学号
+\authorid{}
+% 学院
+\college{}
+% 专业
+\major{}
+\enmajor{Major}
+% 学位情况
+\enbachelor{}
+\enmaster{Master of Engineering}
+% 研究方向
+\workon{}
+% 导师
+\supervisor{}
+\ensupervisor{}
+% 日期
+\submitdate{}
+\defensedate{}
+\endate{Month, 2026}
+% 答辩主席
+\chair{}
+
+\begin{document}
+\maketitle
+
+\frontmatter
+\input{chapters/abstract}
+\tableofcontents
+\listoffigures
+\listoftables
+\input{chapters/notation}
+
+\mainmatter
+\input{chapters/ch1}
+\input{chapters/ch2}
+\input{chapters/ch3}
+\input{chapters/ch4}
+\input{chapters/ch5}
+\input{chapters/summary}
+\bibliography{blind-references}
+\appendix
+\input{chapters/appa}
+\input{chapters/appb}
+\input{chapters/appc}
+
+\backmatter
+\input{chapters/publications_blind}
+
+\end{document}

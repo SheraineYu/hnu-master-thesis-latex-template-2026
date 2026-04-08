@@ -1,0 +1,84 @@
+﻿%!TEX encoding = UTF-8 Unicode
+%!TEX program = xelatex
+
+\documentclass[master,numbers]{hnuthesis}
+\usepackage{bm}
+\usepackage{algorithmicx,algpseudocode}
+\usepackage{float}
+\usepackage{array}
+\usepackage[export]{adjustbox}
+\usepackage{amsmath}
+
+\graphicspath{{figures/}}
+\hypersetup{
+  pdfsubject={HNU Master Thesis Template (2026)},
+  pdfkeywords={HNU, thesis, LaTeX, template}
+}
+
+% 学校代码
+\hnucode{10532}
+% 学校名称
+\hnuname{湖南大学}
+\enhnuname{Hunan University}
+% 中图分类号
+\clc{TM000}
+% 密级
+\secrettext{公开}
+
+% 标题
+\title{论文中文题目}
+\entitle{English Title of the Thesis}
+% 作者
+\author{作者姓名}
+\enauthor{Author Name}
+% 学号
+\authorid{S2026XXXXXX}
+% 学院
+\college{学院名称}
+% 专业
+\major{专业名称}
+\enmajor{Major}
+% 学位情况
+\enbachelor{B.E. (University), 202X}
+\enmaster{Master of Engineering}
+% 研究方向
+\workon{研究方向}
+% 导师
+\supervisor{导师姓名\ 职称}
+\ensupervisor{Supervisor Title}
+% 日期
+\submitdate{二〇二六年X月}
+\defensedate{二〇二六年X月}
+\endate{Month, 2026}
+% 答辩主席
+\chair{答辩主席姓名\ 职称}
+
+\begin{document}
+\maketitle
+
+\frontmatter
+\input{chapters/abstract}
+\tableofcontents
+\listoffigures
+\listoftables
+\input{chapters/notation}
+
+\mainmatter
+\input{chapters/ch1}
+\input{chapters/ch2}
+\input{chapters/ch3}
+\input{chapters/ch4}
+\input{chapters/ch5}
+\input{chapters/summary}
+\bibliography{references}
+\appendix
+\input{chapters/appa}
+\input{chapters/appb}
+\input{chapters/appc}
+
+\backmatter
+\input{chapters/publications}
+\input{chapters/acknowledgements}
+\input{chapters/projects}
+
+\end{document}
